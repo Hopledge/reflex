@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "7abc8694d25bc8d0c8e49ea4bdb495ac45cf9bac035392f8557519319c11e9b4"
+            "sha256": "0876a746e7a21ef6d62ce6d9bebe5e27acd5b7ead6fc5d7e8f612436e9ff1566"
         },
         "pipfile-spec": 6,
         "requires": {},
@@ -560,12 +560,12 @@
         },
         "pymdown-extensions": {
             "hashes": [
-                "sha256:1b55d280bae14180ff4f1322202419b21c9d3e3884a61685cbba3ccb16983c83",
-                "sha256:5fd246a805a10c0e79f3ef3b9348c06d6554800d02e782b3434c28b7df892331"
+                "sha256:631014f666999ef18724be596a808ed0e88a3b3d44c7fb160048ba031ce8dcbe",
+                "sha256:b2807d66b11fe7d0f870c0e1a599146c7aeec48799506b871968fcba508ce665"
             ],
             "index": "pypi",
             "markers": "python_full_version >= '3.11.5'",
-            "version": "==14.0.1"
+            "version": "==14.1"
         },
         "python-dateutil": {
             "hashes": [
